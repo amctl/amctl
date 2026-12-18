@@ -12,7 +12,7 @@
   <br />
   <a href="https://github.com/amctl"><img src="https://img.shields.io/badge/GitHub-0D0B16?style=for-the-badge&logo=github&logoColor=C4B5FD" alt="GitHub" /></a>
   <a href="https://amctl.dev"><img src="https://img.shields.io/badge/Website-0D0B16?style=for-the-badge&logo=firefoxbrowser&logoColor=C4B5FD" alt="Website" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0D0B16?style=for-the-badge&logo=protonmail&logoColor=C4B5FD" alt="Email" /></a>
+  <a href="mailto:workwitharnavmehta@gmail.com"><img src="https://img.shields.io/badge/Email-0D0B16?style=for-the-badge&logo=protonmail&logoColor=C4B5FD" alt="Email" /></a>
 </div>
 
 <p align="center"><img src="./assets/divider.png" width="100%" alt="Pixel divider" /></p>
