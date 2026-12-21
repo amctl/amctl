@@ -87,14 +87,33 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amctl/micrograd-from-scratch">✦ Built Micrograd from Scratch</a></h3>
-      <p>Well micrograd is a library which implement basic classes for a value, neuron, NLP, and implements things like backtracking.</p>
-      <p><code>Python</code> <code>OPEN SOURCE</code></p>
+      <h3><a href="https://github.com/amctl/gentoo-kernel">✦ Custom Kernel Config</a></h3>
+      <p>Custom gentoo kernel config files for zenbook 14.</p>
+      <p><code>Config</code> <code>OPEN SOURCE</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/amctl/gpack">✦ gpack</a></h3>
       <p>It is a deterministic, versioned binary asset archive format, CLI tool, and Goose runtime library built for game and runtime assets with fast random-access asset reads.</p>
       <p><code>Goose</code> <code>OPEN SOURCE</code></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="./assets/divider.png" width="100%" alt="Pixel divider" /></p>
+
+## <code>> learnings/</code>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amctl/micrograd-from-scratch">✦ Built Micrograd from Scratch</a></h3>
+      <p>Well micrograd is a library which implement basic classes for a value, neuron, NLP, and implements things like backtracking.</p>
+      <p><code>Python</code> <code>OPEN SOURCE</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amctl/rag-from-scratch">✦ Built a Simple RAG from Scratch</a></h3>
+      <p>a simple rag implemented from scratch in python</p>
+      <p><code>Python</code> <code>OPEN SOURCE</code></p>
     </td>
   </tr>
 </table>
