@@ -75,14 +75,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/amctl/bob-the-maker">✦ Bob the Maker</a></h3>
+      <p>Token-frugal, skeptical product & engineering skill wedge (gate, build, persona-review, setup) for Claude Code, Codex, Antigravity, and pi.</p>
+      <p><code>Python</code> <code>OPEN SOURCE</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/amctl/learning-framework">✦ Learning Framework</a></h3>
+      <p>A standalone, local-first CS learning framework where an AI agent drafts course specifications and Java tests, while a Python runtime enforces learning invariants—explicit trust, spaced repetition, mastery gating, and manual test review—without letting AI grade submissions or unlock XP on its own.</p>
+      <p><code>Python</code> <code>OPEN SOURCE</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/amctl/micrograd-from-scratch">✦ Built Micrograd from Scratch</a></h3>
       <p>Well micrograd is a library which implement basic classes for a value, neuron, NLP, and implements things like backtracking.</p>
       <p><code>Python</code> <code>OPEN SOURCE</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amctl/jasmine_sprout_nethunter">✦ Modified and compiled a custom kernel for Mi A2</a></h3>
-      <p>Compiled a custom kernel for jasmine_sprout with nethunter support, also used AnyKernel3 to create a flashable zip file for it.</p>
-      <p><code>C</code> <code>OPEN SOURCE</code></p>
+      <h3><a href="https://github.com/amctl/gpack">✦ gpack</a></h3>
+      <p>It is a deterministic, versioned binary asset archive format, CLI tool, and Goose runtime library built for game and runtime assets with fast random-access asset reads.</p>
+      <p><code>Goose</code> <code>OPEN SOURCE</code></p>
     </td>
   </tr>
 </table>
