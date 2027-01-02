@@ -80,16 +80,16 @@
       <p><code>Python</code> <code>OPEN SOURCE</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amctl/learning-framework">✦ Learning Framework</a></h3>
-      <p>A standalone, local-first CS learning framework where an AI agent drafts course specifications and Java tests, while a Python runtime enforces learning invariants—explicit trust, spaced repetition, mastery gating, and manual test review—without letting AI grade submissions or unlock XP on its own.</p>
-      <p><code>Python</code> <code>OPEN SOURCE</code></p>
+      <h3><a href="https://github.com/amctl/nflow">✦ nflow</a></h3>
+      <p>Visual Linux host network-stack flow mapper, diagnostic engine, and CLI/TUI</p>
+      <p><code>Rust</code> <code>OPEN SOURCE</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/amctl/gentoo-kernel">✦ Custom Kernel Config</a></h3>
-      <p>Custom gentoo kernel config files for zenbook 14.</p>
-      <p><code>Config</code> <code>OPEN SOURCE</code></p>
+      <h3><a href="https://github.com/amctl/binv">✦ binv</a></h3>
+      <p>Explore binary file structures and raw bytes side by side in the terminal</p>
+      <p><code>Python</code> <code>OPEN SOURCE</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/amctl/gpack">✦ gpack</a></h3>
